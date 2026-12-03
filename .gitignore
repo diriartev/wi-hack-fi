@@ -1,0 +1,53 @@
+# =============================================================================
+#  .gitignore — NUNCA subir datos del entorno ni material capturado
+# =============================================================================
+
+# Configuracion real (lleva tus SSID/BSSID/MAC/interfaces). Usa config.example.sh
+config.sh
+
+
+# --- Material CAPTURADO: claves, handshakes, credenciales, trazas ------------
+capturas/
+*.hc22000
+*.pcapng
+*.pcap
+*.cap
+*.bpf
+*.potfile
+*.hccapx
+
+# Kismet
+*.kismet
+*.kismet-journal
+
+# Portal cautivo / Enterprise: credenciales y logs capturados
+portal/capturadas.log
+portal/wps-claves.log
+portal/credenciales-enterprise.log
+portal/wpe-*.log
+portal/*.log
+
+# Informes y exports generados (pueden contener redes del vecindario)
+informes/*.html
+informes/*.json
+informes/*.csv
+informes/*.txt
+
+# Bitacora de eventos (puede contener BSSIDs reales)
+logs/
+
+# Wordlists a medida generadas (cupp, colombia, etc.)
+wordlists/
+
+# Fuentes compiladas de hostapd-wpe/mana
+hostapd-wpe-src/
+hostapd-mana-src/
+
+# Consentimiento de uso (local a cada equipo)
+.consentimiento
+
+# Basura
+__pycache__/
+*.pyc
+*~
+*.tmp
